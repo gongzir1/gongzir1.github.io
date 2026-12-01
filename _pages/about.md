@@ -13,6 +13,7 @@ I am also currently a Research Assistant and member of the <a href="https://www.
 
 Publications
 ======
+- Yingying Huang, Zirui Gong, Jianting Ning, Min Luo, Zongyang Zhang, and Leo Yu Zhang. _["SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data"](https://openreview.net/forum?id=Ht1YpvMQrh)_, accepted at the AAAI Conference on Artificial Intelligence 2027 (AAAI 2027). [PDF](https://openreview.net/pdf?id=Ht1YpvMQrh)
 - Zirui Gong, et al. _"ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning through Activation Recovery"_, in IEEE Symposium on Security and Privacy 2026 (S&P).
 - Chen, Z., Zirui Gong, et al. _"Beyond Denial-of-Service: The Puppeteer's Attack for Fine-Grained Control in Ranking-Based Federated Learning"_, in Proceedings of the Web Conference 2026 (WWW 2026).
 - Zirui Gong, et al. _"Not All Edges are Equally Robust: Evaluating the Robustness of Ranking-Based Federated Learning"_, in IEEE Symposium on Security and Privacy 2025 (S&P).
